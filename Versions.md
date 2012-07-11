@@ -1,0 +1,13 @@
+# Version history of the software
+
+## 1.0
+This is a slightly cleaned up copy of what runs at home.  It still needs some features in order to be useful to less technical folks, but in general I thin kit will only appeal to the at least slightly geeky amongst us.
+
+###To Do
+1. Install script (I'm thinking of the installer for phpBB as a model, one nice install.php that sets up everything)
+1. Maintenance tools.  Something that is structurally aware of the tables and can clean up old data if you think your archives are too long.  Should also be able to fix broken indexes etc.
+1. Access control.  Depending on where you install this, it might have a public face.  Certainly any admin functions should be behind a password, and depending on how you feel about privacy you might want some or all data to be private.  Perhaps only let month old data be visible publicly.
+1. Now that it's been released into the wild, adding other thermostats and operating platforms would make this more useful to a wider audience.  That is beyond the scope of what I'll (ThermoMan) attempt.
+
+###Where this came from.
+I own an HP EX495 on which I added xampp.  In November of 2011 I wrote a small piece of code to start pulling temperature history off my thermostat.  The database grew "organically" (polite words for hacked together without prior planning based on whims) and bits of code are left over from old charting packages.  Hopefully from version "1.0" it will become cleaner and leaner.
