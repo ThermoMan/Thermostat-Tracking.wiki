@@ -1,7 +1,7 @@
 # Version history of the software
 
 ## 1.0
-This is a slightly cleaned up copy of what runs at home.  It still needs some features in order to be useful to less technical folks, but in general I thin kit will only appeal to the at least slightly geeky amongst us.
+This is a slightly cleaned up copy of what runs at home.  It still needs some features in order to be useful to less technical folks, but in general I think it will only appeal to the at least slightly geeky amongst us.
 
 ###To Do
 1. Install script (I'm thinking of the installer for phpBB as a model, one nice install.php that sets up everything)
