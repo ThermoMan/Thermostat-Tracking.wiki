@@ -10,4 +10,4 @@ The blue bar is the compressor. Hmm, is this data suggesting I ought to improve 
 Here are the indoor high and low temperatures over the data collection history.  Windows open until mid-December, then the heater kicked in to keep a minimum temp of 65 degrees through March.  The A/C got turned on in May.
 
 ![Outdoor temp](http://freitag.theinscrutable.us/i_made_this/thermo/screenshots/outdoor_temp.png)
-Over the same time period, here is the outdoor temperature log.  Presently the two charts use an automatic scale which makes them harder to eyeball for comparison.
+Over the same time period, here is the outdoor temperature log.  The two charts use a guided min/max from the config, but the true min/max is controlled by actual data, so there may be some differences in scale.
