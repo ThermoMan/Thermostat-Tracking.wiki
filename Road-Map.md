@@ -6,6 +6,7 @@ Right now these are in no particular order.
 
 **Data display ideas**
 * Add dashboard.
+* Add/Edit annotation.
 
 **Information processing ideas**
 * Add alarm conditions - things that need to brought to attention (show on dashboard?, email?, SMS?).
