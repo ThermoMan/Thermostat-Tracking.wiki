@@ -15,5 +15,8 @@ Here are the indoor high and low temperatures over the data collection history. 
 ![Outdoor temp](http://freitag.theinscrutable.us/i_made_this/thermo/screenshots/outdoor_temp.png)
 Over the same time period, here is the outdoor temperature log.  The two charts use a guided min/max from the config, but the true min/max is controlled by actual data, so there may be some differences in scale.
 
-![Whole Interface](http://freitag.theinscrutable.us/i_made_this/thermo/screenshots/tab_daily.png)
+![Whole Interface - daily detail tab](http://freitag.theinscrutable.us/i_made_this/thermo/screenshots/tab_daily.png)
 Here is what the whole web application looks like.  This is showing the same daily chart as above but over a wider span of dates.  You can see the controls too.  The dates and cycle check-boxes are remembered from session to session with cookies.
+
+![Whole Interface - history tab](http://freitag.theinscrutable.us/i_made_this/thermo/screenshots/tab_history.png)
+This again is the whole web app, showing the controls available on the history tab.
