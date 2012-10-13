@@ -1,5 +1,8 @@
 # Version history of the software
 
+## 2.0
+With a push from [phareous](https://github.com/phareous) I added multiple thermostats and changed the internal SQL to use prepared statements.  I also really tweaked the charts to a more people friendly presentation of the data.
+
 ## 1.0
 This is a slightly cleaned up copy of what runs at home.  It still needs some features in order to be useful to less technical folks, but in general I think it will only appeal to the at least slightly geeky amongst us.
 
