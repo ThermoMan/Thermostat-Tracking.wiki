@@ -1,8 +1,8 @@
 Right now these are in no particular order.
 
 **External user ideas**
-* Port for low power data collection and web presentation on DD-WRT firmware router (e.g. http://arouter.blogspot.com/2011/07/lighttpd-and-php-on-dd-wrt-possibly.html)
-* Port for low power data collection and web presentation from a Synology NAS (such as http://www.synology.com/us/products/DS211j/index.php)
+* Port for low power data collection and web presentation on DD-WRT firmware router like this [example](http://arouter.blogspot.com/2011/07/lighttpd-and-php-on-dd-wrt-possibly.html)
+* Port for low power data collection and web presentation such as a [Synology NAS](http://www.synology.com/us/products/DS211j/index.php)
 
 **Data collection ideas**
 * Add concept of "location" - each location may have multiple stats, move outside temp collection to location.
