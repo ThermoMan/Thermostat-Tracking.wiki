@@ -28,6 +28,6 @@ Right now these are in no particular order.
 * Finish installer code.
 
 **Completed features**
-* Support for more than one thermostat at a time.  (Used concepts from the code fork by [phareous]https://github.com/phareous/3M-50-Thermostat-Tracking. )
+* Support for more than one thermostat at a time.  (Used concepts from the code fork by [phareous](https://github.com/phareous/3M-50-Thermostat-Tracking). )
 * upgrade/migration code to go from v1 data structure to v2 data structure. You do need to know what you're doing in SQL to use this.
 
