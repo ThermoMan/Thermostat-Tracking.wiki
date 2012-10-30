@@ -7,6 +7,8 @@ Right now these are in no particular order.
 **Data collection ideas**
 * Add concept of "location" - each location may have multiple stats, move outside temp collection to location.
 * Thermostat API can experience "transient errors" resulting in a '-1' reported back through the API to the calling routine.  Can work around this by performing a retry when -1 is seen from the thermostat.  ([Waiting on more reporting to determine the frequency of occurrence.](https://github.com/ThermoMan/3M-50-Thermostat-Tracking/issues/2))
+* The Weather Underground API can experience transient errors resulting in a default value of '-999' reported back to the database.  Can work around this when bad data is seen from the API.  Also change the -999 to a NULL which does not interfere with the auto scaling in the chart package.
+* Add support for [Nest](http://support.nest.com/) [API](http://www.wiredprairie.us/blog/index.php/archives/1442)  (A friend of a friend has a Nest but liked my charts better - Sweet!)
 
 **Data display ideas**
 * Add dashboard.
