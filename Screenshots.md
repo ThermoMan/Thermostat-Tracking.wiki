@@ -1,3 +1,14 @@
+# GIT completely ignores this line and does not render it! (delete this when the preceding is no longer true)
+
+# Here are links to Browser specific views
+[Firefox](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_firefox_17b3.png)
+
+[Chrome](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_chrome.png)
+
+[IE](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_iexplore_9.png) (Looks terrible thanks to IE not following CSS standards.)
+
+# These are close-ups of the various charts
+
 ![Daily temperature tracking](http://freitag.theinscrutable.us/i_made_this/thermo/screenshots/temp_log.png)
 Here is a sample of detail data for one day.  This shows the indoor and outdoor temperatures every 30 minutes.  I've heard that holding a 20 degree delta off the outside temperature indicates that your A/C is working quite well.  Doing that while not breaking the bank is the key!
 
