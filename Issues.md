@@ -4,3 +4,8 @@ Some issues need a screenshot to help explain them - after all a picture is wort
 ![Two CSS issues in Chrome](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/tab_space_chrome.png)
 Since the application was designed with Firefox in mind, the spacing issues are considered to be in Chrome.  The vertical spacing between the tabs and the body of the content really should not happen (perhaps caused by different interpretations of "em" and could be fixed by switching to "px"?)
 The horizontal spacing issues are caused because Chrome has an added feature with a drop down indicator showing a calendar selection tool.  They also recently (a couple versions back) added the up/down one click editing tools which take up even more horizontal space.  There is no real way around this - and once Firefox fully supports HTML5 they tool will add a similar device for editing dates.
+
+
+
+![IE gets it's own screen](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_iexplore_9_bad_css.png)
+IE renders it so badly that it gets it's own screenshot.  No support for CSS3 in IE I guess.  It is beyond the scope of the project to make the application development look good in IE.  Use a real browser folks...
