@@ -21,3 +21,6 @@ This code assumes a working [LAMP](http://en.wikipedia.org/wiki/LAMP_%28software
 
 ## Version history
 [Description of history](https://github.com/ThermoMan/3M-50-Thermostat-Tracking/wiki/Versions)
+
+## Issues
+Some [issues](https://github.com/ThermoMan/3M-50-Thermostat-Tracking/wiki/Issues) require picture assist for explanation.
