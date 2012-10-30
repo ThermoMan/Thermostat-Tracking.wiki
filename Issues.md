@@ -7,5 +7,6 @@ The horizontal spacing issues are caused because Chrome has an added feature wit
 
 
 
+
 ![IE gets it's own screen](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_iexplore_9_bad_css.png)
 IE renders it so badly that it gets it's own screenshot.  No support for CSS3 in IE I guess.  It is beyond the scope of the project to make the application development look good in IE.  Use a real browser folks...
