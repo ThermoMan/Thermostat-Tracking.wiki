@@ -19,5 +19,9 @@ Over the same time period, here is the outdoor temperature log.  The two charts 
 Here is what the whole web application looks like.  This is showing the same daily chart as above but over a wider span of dates.  You can see the controls too.  The dates and cycle check-boxes are remembered from session to session with cookies.
 Presently choosing a thermostat on this tab, chooses a thermostat for all data displays.
 
+![Chrome Date Input](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_chrome.png)
+![Chrome Date Input](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_chrome_date.png)
+Google Chrome offers better controls for date input, but the spacing can be slightly off
+
 ![Whole Interface - history tab](http://freitag.theinscrutable.us/i_made_this/thermo/screenshots/tab_history.png)
 This again is the whole web app, showing the controls available on the history tab.
