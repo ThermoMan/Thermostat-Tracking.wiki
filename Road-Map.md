@@ -12,6 +12,7 @@ Right now these are in no particular order.
 **Data display ideas**
 * Add dashboard.
 * Add/Edit annotation.
+* Change the background color on fields that are remembered via cookie so that a glance lets you know.
 
 **Information processing ideas**
 * Add alarm conditions - things that need to brought to attention (show on dashboard?, email?, SMS?).
