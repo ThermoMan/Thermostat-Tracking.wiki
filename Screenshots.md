@@ -1,5 +1,3 @@
-# GIT completely ignores this line and does not render it! (delete this when the preceding is no longer true)
-
 # Here are links to Browser specific views
 [Firefox](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_firefox_17b3.png)
 
@@ -26,9 +24,13 @@ Here are the indoor high and low temperatures over the data collection history. 
 ![Outdoor temp](http://freitag.theinscrutable.us/i_made_this/thermo/screenshots/outdoor_temp.png)
 Over the same time period, here is the outdoor temperature log.  The two charts use a guided min/max from the config, but the true min/max is controlled by actual data, so there may be some differences in scale.
 
-![Whole Interface - daily detail tab](http://freitag.theinscrutable.us/i_made_this/thermo/screenshots/tab_daily.png)
-Here is what the whole web application looks like.  This is showing the same daily chart as above but over a wider span of dates.  You can see the controls too.  The dates and cycle check-boxes are remembered from session to session with cookies.
+# The whole interface
+![Whole Interface - daily detail tab](http://freitag.theinscrutable.us/i_made_this/thermo/screenshots/tab_dashboard.png)
+The dashboard is now functional (as of June 29, 2013) providing an instantaneous view of outdoor and indoor data.
 Presently choosing a thermostat on this tab, chooses a thermostat for all data displays.
+
+![Whole Interface - daily detail tab](http://freitag.theinscrutable.us/i_made_this/thermo/screenshots/tab_daily.png)
+Here is what the whole web application looks like.  This is showing the same daily chart as above but over a different span of dates.  You can see the controls too.  The dates and cycle check-boxes are remembered from session to session with cookies.
 
 ![Chrome Date Input](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_chrome.png)
 ![Chrome Date Input](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_chrome_date.png)
