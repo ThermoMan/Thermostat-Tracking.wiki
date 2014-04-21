@@ -1,6 +1,6 @@
 # Version history of the software
 
-## 2.5
+## 2.1
 As part of the push to version 3.0 (which should have intentional support for multiple thermostats instead of the accidental support which now exists and also support multiple users) [unlstorm](https://github.com/unlstorm) split the set points out into their own table.  This move will stop the temperature history table fro growing absurdly large as more users, thermostats, and history accumulate.  This does create a small DB incompatibility with older code.
 
 ## 2.0
