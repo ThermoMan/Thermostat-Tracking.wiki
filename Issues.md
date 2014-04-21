@@ -1,3 +1,6 @@
+Assuming the code works as intended in Firefox (what I'm choosing to call the target platform) it's a secondary and extra effort to make it look right in other browsers.  Mostly it is because of the varying degrees of CSS support.
+
+
 Some issues need a screenshot to help explain them - after all a picture is worth a thousand words.
 
 
@@ -9,4 +12,4 @@ The horizontal spacing issues are caused because Chrome has an added feature wit
 
 
 ![IE gets it's own screen](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_iexplore_9_bad_css.png)
-IE renders it so badly that it gets it's own screenshot.  No support for CSS3 in IE I guess.  It is beyond the scope of the project to make the application development look good in IE.  Use a real browser folks...
+IE 9 renders it so badly that it gets it's own screenshot.  There support for CSS3 in IE 9 I guess?  It is beyond the scope of the project to make the application development look good in IE.  Use a real browser folks...  (Update: In IE 11 it is certainly a better looking thing!)
