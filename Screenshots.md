@@ -1,5 +1,5 @@
 # Here are links to Browser specific views
-[Firefox](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_firefox_17b3.png)
+[Firefox](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_firefox_29b8.png)
 
 [Chrome](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_chrome.png)
 
