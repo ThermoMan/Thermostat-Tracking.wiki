@@ -12,4 +12,4 @@ The horizontal spacing issues are caused because Chrome has an added feature wit
 
 
 ![IE gets it's own screen](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_iexplore_9_bad_css.png)
-IE 9 renders it so badly that it gets it's own screenshot.  There support for CSS3 in IE 9 I guess?  It is beyond the scope of the project to make the application development look good in IE.  Use a real browser folks...  (Update: In IE 11 it is certainly a better looking thing!)
+IE 9 renders it so badly that it gets it's own screenshot.  There is no support for CSS3 in IE 9 I guess?  It is beyond the scope of the project to make the application development look good in IE.  Use a real browser folks...  (Update: In IE 11 it is certainly a better looking thing!)
