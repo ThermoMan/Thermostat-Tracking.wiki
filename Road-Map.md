@@ -24,7 +24,7 @@ Right now these are in no particular order.
 * Add sqlite support (requires abstraction layer between DB API and functional code - opening the door for support of many DB types)
 
 **User interface**
-* Add web config page so that you don't have to SFTP into your server and manually edit config.php each time - requires some kind of security so random people can't mess with your settings.  _Work on this is actively in progress._
+* Add web config page so that you don't have to SFTP into your server and manually edit config.php each time - requires some kind of security so random people can't mess with your settings.  _Work on this is passively in progress._
 
 **Misc**
 * Finish installer code.
