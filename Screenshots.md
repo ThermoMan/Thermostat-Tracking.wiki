@@ -26,7 +26,7 @@ Over the same time period, here is the outdoor temperature log.  The two charts 
 
 # The whole interface
 ![Whole Interface - daily detail tab](http://freitag.theinscrutable.us/i_made_this/thermo/screenshots/tab_dashboard.png)
-The dashboard is now functional (as of June 29, 2013) providing an instantaneous view of outdoor and indoor data.
+The dashboard provided an instantaneous view of outdoor and indoor data.
 Presently choosing a thermostat on this tab, chooses a thermostat for all data displays.
 
 ![Whole Interface - daily detail tab](http://freitag.theinscrutable.us/i_made_this/thermo/screenshots/tab_daily.png)
