@@ -3,7 +3,7 @@
 
 [Chrome](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_chrome.png)
 
-[IE](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_iexplore_9.png) (Looks terrible thanks to IE not following CSS standards.)
+[IE 11](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_iexplore_11.png) (Since IE began following CSS standards, the appearance is much improved.  [IE 9](http://www.theinscrutable.us/i_made_this/thermo0/screenshots/daily_iexplore_9.png) )
 
 # These are close-ups of the various charts
 
