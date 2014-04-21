@@ -32,7 +32,7 @@ Right now these are in no particular order.
 * The Weather Underground API can experience transient errors resulting in a default value of '-999' reported back to the database.  Can work around this when bad data is seen from the API.  Also change the -999 to a NULL which does not interfere with the auto scaling in the chart package.
 * Add dashboard.
 
-** Rejected features **
+**Rejected features**
 * When DB is not available, save information to a local file for loading later.  Rejected because if the DB is unavailable, there is no contact with the thermostat because you don't know where it is or that it even exists.
 * Change the background color on fields that are remembered via cookie so that a glance lets you know.  Rejected because browsers defer to the OS for the appearance of most of the input mechanisms.  Using custom input methods would work, but that is a whole other project and beyond the scope of this software.
 * Add/Edit annotation. Rejected because I forgot what this meant.  I should have used a better description when I added it to the list.
