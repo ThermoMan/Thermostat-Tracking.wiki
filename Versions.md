@@ -1,5 +1,8 @@
 # Version history of the software
 
+## 2.5
+As part of the push to version 3.0 (which should have intentional support for multiple thermostats instead of the accidental support which now exists and also support multiple users) [unlstorm](https://github.com/unlstorm) split the set points out into their own table.  This move will stop the temperature history table fro growing absurdly large as more users, thermostats, and history accumulate.  This does create a small DB incompatibility with older code.
+
 ## 2.0
 With a push from [phareous](https://github.com/phareous) I added multiple thermostats and changed the internal SQL to use prepared statements.  I also really tweaked the charts to a more people friendly presentation of the data.  The tabs were converted from a JavaScript implementation to a pure CSS3 implementation (which is separately downloadable to add to your own projects [here](https://github.com/ThermoMan/Tabbed-Interface-CSS-Only))
 
