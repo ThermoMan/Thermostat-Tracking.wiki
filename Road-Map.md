@@ -10,6 +10,7 @@ Right now these are in no particular order.
 * Add support for [Nest](http://support.nest.com/) [API](http://www.wiredprairie.us/blog/index.php/archives/1442)  (A friend of a friend has a Nest but liked my charts better - Sweet!)
 
 **Data display ideas**
+* Convert from PHP charting library to JavaScript library.  This will push the workload from the server to the client. (Here is a library I am considering using: http://www.flotcharts.org/flot/examples/axes-multiple/index.html)
 
 **Information processing ideas**
 * Add alarm conditions - things that need to brought to attention (show on dashboard?, email?, SMS?).
