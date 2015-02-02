@@ -7,7 +7,7 @@ Right now these are in no particular order.
 
 **Data collection ideas**
 * Move outside temp collection to location which will require adding the concept of "location" - each location may have multiple stats.
-* Add support for [Nest](http://support.nest.com/) [API](http://www.wiredprairie.us/blog/index.php/archives/1442)  (A friend of a friend has a Nest but liked my charts better - Sweet!)
+* Add support for [Nest](https://developer.nest.com/documentation/api-reference) [API](http://www.wiredprairie.us/blog/index.php/archives/1442)  (A friend of a friend has a Nest but liked my charts better - Sweet!)
 
 **Data display ideas**
 * Convert from PHP charting library to JavaScript library.  This will push the workload from the server to the client. (Here is a library I am considering using: http://www.flotcharts.org/flot/examples/axes-multiple/index.html)
