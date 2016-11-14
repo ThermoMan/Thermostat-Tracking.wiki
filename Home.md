@@ -24,3 +24,6 @@ This code assumes a working [LAMP](http://en.wikipedia.org/wiki/LAMP_%28software
 
 ## Issues
 Some [issues](https://github.com/ThermoMan/3M-50-Thermostat-Tracking/wiki/Issues) require picture assist for explanation.
+
+## Feature Requests
+You have to edit the feature request wiki page to add a feature request.  Unless you know of a feature of GitHub to handle this? [Feature Requests](https://github.com/ThermoMan/3M-50-Thermostat-Tracking/wiki/Requests)
