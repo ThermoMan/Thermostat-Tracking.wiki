@@ -1,5 +1,9 @@
 # Version history of the software
 
+## 3.0 alpha 1
+Not pushed to GitHub yet (perhaps I should call it pre-alpha?) but this version has a more normalized database, locations are their own thing (as is the collection of outside data).  Electric meter reading (via TED 5000) is integrated from __ (other project which is now dead) and charting is migrating from the server side code handled with pChart to a client side chart drawing library.  Here's a sneak peek of it.
+![](https://lh3.googleusercontent.com/-2YVLWW5WIyM/WznU-ESQR0I/AAAAAAAAAEM/8r66SWZt68oH-bPsDPr9DVjvp-jowMfuwCL0BGAs/w530-d-h291-n-rw/NewCharting.jpg)
+
 ## 2.1
 As part of the push to version 3.0 (which should have intentional support for multiple thermostats instead of the accidental support which now exists and also support multiple users) [unlstorm](https://github.com/unlstorm) split the set points out into their own table.  This move will stop the temperature history table fro growing absurdly large as more users, thermostats, and history accumulate.  This does create a small DB incompatibility with older code.
 
