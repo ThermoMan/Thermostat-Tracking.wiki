@@ -2,6 +2,7 @@
 
 ## 3.0 alpha 1
 Not pushed to GitHub yet (perhaps I should call it pre-alpha?) but this version has a more normalized database, locations are their own thing (as is the collection of outside data).  Electric meter reading (via TED 5000) is integrated from my other [project](https://github.com/ThermoMan/TED-5000-Electricity-Tracking) (which is now dead) and charting is migrating from the server side code handled with [pChart](http://www.pchart.net/) to a [client side drawing library](https://www.amcharts.com/).  Here's a sneak peek of it.
+
 ![](https://lh3.googleusercontent.com/-2YVLWW5WIyM/WznU-ESQR0I/AAAAAAAAAEM/8r66SWZt68oH-bPsDPr9DVjvp-jowMfuwCL0BGAs/w530-d-h291-n-rw/NewCharting.jpg)
 
 ## 2.1
